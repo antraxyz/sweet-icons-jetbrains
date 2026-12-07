@@ -1,0 +1,18 @@
+<idea-plugin>
+    <id>org.guiverso.sweeticons</id>
+    <name>Sweet Icons for JetBrains</name>
+    <vendor email="contato@guiverso.org">Guiverso</vendor>
+
+    <description><![CDATA[
+        <p><b>Sweet Icons for JetBrains</b> brings a Sweet-inspired icon theme
+        to PhpStorm, with additional icons for PHP, Laravel, React,
+        TypeScript and modern web development.</p>
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <fileIconProvider implementation="org.guiverso.sweeticons.icons.SweetFileIconProvider"/>
+        <iconProvider implementation="org.guiverso.sweeticons.icons.SweetDirectoryIconProvider"/>
+    </extensions>
+</idea-plugin>
