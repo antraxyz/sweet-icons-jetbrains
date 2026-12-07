@@ -4,8 +4,6 @@
 
 ## [Unreleased]
 
-## [2.7.0] - 2026-12-06
-
 ### Added
 
 - Add `out` directory to `.gitignore`.
