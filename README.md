@@ -2,7 +2,7 @@
 
 **Sweet Icons by Guiverso** is a JetBrains plugin that brings a Sweet-inspired icon theme to PhpStorm, with additional icons for PHP, Laravel, React, TypeScript and modern web development.
 
-The icon mapping is based on the [Sweet VSCode Icons](https://github.com/) theme, as stated in [`LICENSE-SWEET-VSCODE-ICONS`](LICENSE-SWEET-VSCODE-ICONS).
+The icon mapping is based on the [Sweet VSCode Icons](https://github.com/EliverLara/sweet-vscode-icons) theme, as stated in [`LICENSE-SWEET-VSCODE-ICONS`](LICENSE-SWEET-VSCODE-ICONS).
 
 ## Features
 

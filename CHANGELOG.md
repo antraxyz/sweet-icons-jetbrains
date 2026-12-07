@@ -1,8 +1,10 @@
 <!-- Keep a Changelog guide -> https://keepachangelog.com -->
 
-# IntelliJ Platform Plugin Template Changelog
+# Sweet Icons by Guiverso Changelog
 
 ## [Unreleased]
+
+## [2.7.0] - 2026-12-06
 
 ### Added
 
